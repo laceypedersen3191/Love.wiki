@@ -4,4 +4,8 @@ The bond of 'Brotherly Love' goes deeper than just the tie of marriage and blood
 
 America has  been built upon a constitutional bond of signatures which were created by our founding fathers. These men were brothers in faith of our country's future, and how they bonded with one another by gathering as one to write the U.S. Constitution is a prime example of one of the several steps America has taken up higher to share in Brotherly Love; for we began as a band of brothers who loved their country and its people. 
 
-### [Brotherhood in Service]:
+## [Brotherhood in Service]:
+
+### [Military Service]:
+
+### [Federal Government Servitude]:
