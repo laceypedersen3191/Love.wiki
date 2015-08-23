@@ -13,5 +13,6 @@ The Lord Jesus is a loving and understanding Heavenly Father to me, and he is to
  
 ### The many forms of love, wrapped in one, become profound?
 
+If you take a deeper gaze into the concept of "One Love," what exactly do you see? I see the concept of a higher power devoted to one truth, wrapped within the Love of One. Not just one person, place or thing; persay, but perhaps this concept is called forth more so toward "One Nation under One God..." Sound familiar? All too often do we deny ourselves the beauty infact, that our roots grow deeper into our country; penetrating places we often do not even realize exist within ourselves, and this is something that detatches us from our Lord and also from ourselves, so I am now led to believe.
 
-### 
+The beauty of patriotism is the love and peity
